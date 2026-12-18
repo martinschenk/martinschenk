@@ -1,10 +1,14 @@
 # Hey, I'm Martin 👋
 
-Full-Stack Developer · PHP/Laravel, Vue, Python/FastAPI, TypeScript · AI integration (LLM, RAG, MCP). Programming since 1983, own software company in Madrid since 1999.
+Custom AI employees for companies · Automation engineer (Dipl.-Ing. FH) · Madrid. Programming since 1983, own software company in Madrid since 1999.
 
-I build complete web applications, from database design to running them on the server. My core is PHP with Laravel (since version 5.6) and Vue; in my own products, which are in operation today, I also work with Python/FastAPI, TypeScript/Next.js and PostgreSQL. I build AI into the software you already use (LLM, RAG, MCP), and I take responsibility for keeping it running.
+I set up AI employees in companies, connect them to the software they already use, run them and answer for them. Mine has been working on its own since October 2026: [how it works and what it may not do](https://martin-schenk.es/blog/my-first-ai-employee-works-alone/).
+
+Underneath it is the same craft as always: complete web applications, from database design to running them on the server. PHP with Laravel and Vue, Python/FastAPI, TypeScript/Next.js and PostgreSQL.
 
 ## What I build
+
+🤖 **[AI employees](https://martin-schenk.es/empleado-de-ia)** – Custom AI employees for companies: set up, connected to your software, operated
 
 🧾 **[Contix](https://contix.es)** – Invoicing with Verifactu for Spanish freelancers. Connect your AI assistant or use the panel.
 
