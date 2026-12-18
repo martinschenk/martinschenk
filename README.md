@@ -1,14 +1,18 @@
 # Hey, I'm Martin 👋
 
-Custom AI employees for companies · Automation engineer (Dipl.-Ing. FH) · Madrid. Programming since 1983, own software company in Madrid since 1999.
+Custom AI employees for companies: I build them, train them on your work, keep them running and stand behind them. Automation engineer (Dipl.-Ing. FH), programming since 1983, own software company in Madrid since 1999.
 
-I set up AI employees in companies, connect them to the software they already use, run them and answer for them. Mine has been working on its own since October 2026: [how it works and what it may not do](https://martin-schenk.es/blog/my-first-ai-employee-works-alone/).
+Every AI employee is made for one concrete, recurring job in your company. It arrives knowing a lot (languages, writing, reading an invoice or a contract) and learns how your company works step by step, like a new hire. What it prepares reaches you with a link: you approve it, correct it or reject it with a reason. Afterwards I maintain and look after it. Mine has been working on its own since October 2026: [how it works and what it may not do](https://martin-schenk.es/blog/my-first-ai-employee-works-alone/).
 
-Underneath it is the same craft as always: complete web applications, from database design to running them on the server. PHP with Laravel and Vue, Python/FastAPI, TypeScript/Next.js and PostgreSQL.
+Underneath is the same craft as always, which is why they connect to the software you already use: databases, APIs and servers, from PHP/Laravel to Python/FastAPI and PostgreSQL.
 
-## What I build
+## What I do
 
-🤖 **[AI employees](https://martin-schenk.es/empleado-de-ia)** – Custom AI employees for companies: set up, connected to your software, operated
+🤖 **[AI employees](https://martin-schenk.es/empleado-de-ia)** – Custom AI employees for companies: built, trained on your work, maintained
+
+## My own products
+
+Built and run with the help of my own AI employees.
 
 🧾 **[Contix](https://contix.es)** – Invoicing with Verifactu for Spanish freelancers. Connect your AI assistant or use the panel.
 
@@ -26,10 +30,6 @@ Underneath it is the same craft as always: complete web applications, from datab
 
 🧠 **[MindBeamer](https://mindbeamer.io)** – AI-powered content automation
 
-☁️ **[Hosting](https://hosting.martin-schenk.es)** – Managed cloud hosting & server migrations
-
-💼 **Custom Web Apps** – Building tailored solutions for clients since 1999
-
 🏗️ **[Palimpalem](https://palimpalem.com)** – Website builder with 1.4M+ sites created
 
 🎈 **[allgood.click](https://allgood.click)** – An AI from 2095 analyses your life, fixes what it can and renames the rest. One button. Inspired by Huxley's *Brave New World* and Adams' *Hitchhiker's Guide*. Just for fun.
@@ -40,13 +40,13 @@ Underneath it is the same craft as always: complete web applications, from datab
 
 ## Writing
 
-📝 **[Building in Public](https://martin-schenk.es/blog/)** – One dev, many projects, built in the open with AI. Honest notes from the daily work: decisions, mistakes, and what actually moves the needle.
+📝 **[Blog](https://martin-schenk.es/blog/)** – How my AI employees work in my own company: what they do alone, what they may not do, and what goes wrong.
 
 ## Tech stack
 PHP, Laravel, Vue.js, JavaScript, TypeScript, Next.js, React, Python, FastAPI, PostgreSQL, MySQL, REST API, Linux, Docker, Plesk, Cloudflare, Amazon Bedrock, Claude API, LLM, RAG, MCP, Claude Code, Stripe, Git
 
 ## How I work
-🤖 I program with Claude Code; I review, test and operate every line myself.
+🤖 My AI employees prepare the work; I decide and stand behind what goes out.
 
 ## Get in touch
-🌐 [martin-schenk.es](https://martin-schenk.es)
+🌐 [martin-schenk.es/empleado-de-ia](https://martin-schenk.es/empleado-de-ia)
